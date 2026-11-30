@@ -26,6 +26,7 @@
       "package": "com.scanverse.scanverseapp"
     },
     "web": {
+      "output": "single",
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
